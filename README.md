@@ -184,6 +184,10 @@ Found a freeze, a crash or untranslated text? Please [open an issue](../../issue
 
 The full translation source (every Japanese line next to its English) is in `gpm_translation_source.zip` in this repo.
 
+## Support
+
+If you'd like to support my work, you can [buy me a coffee on Ko-fi](https://ko-fi.com/waifoof). It's completely optional: everything here stays free.
+
 ## Legal
 
 This is an unofficial fan project, not affiliated with or endorsed by Sony Interactive Entertainment or Alfa System. Gunparade March and all related names belong to their respective owners. Only patch files are distributed; please don't ask for, or share, disc images.
